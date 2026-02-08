@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>💪 INK WORKOUT </title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body {
+      font-family: 'Prompt', sans-serif;
+      background-color: #222831;
+      color: #333;
+      padding: 20px;
+    }
+    h1 {
+      text-align: center;
+      color: #3282B8;
+    }
+    h2 {
+      color: #6096B4;
+      margin-top: 30px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 20px;
+      background: #fff;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    th, td {
+      padding: 12px;
+      text-align: center;
+      border-bottom: 1px solid #eee;
+    }
+    th {
+      background-color: #3282B8;
+      color: white;
+    }
+    a {
+      color: #0F4C75;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    .footer {
+      text-align: center;
+      margin-top: 30px;
+      font-size: 14px;
+      color: #999;
+    }
+    .center-image {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 20px;
+    }
+    .center-image img {
+      max-width: 500px;
+      border-radius: 15px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+    }
+    .toggle-btn {
+      display: inline-block;
+      margin-bottom: 10px;
+      padding: 8px 16px;
+      background-color: #BBE1FA;
+      color: #333;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 14px;
+      transition: 0.2s;
+    }
+    .toggle-btn:hover {
+      background-color: #FB9E3A;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="center-image">
+    <img src="https://media1.tenor.com/m/mWHFvDT3KecAAAAd/bh187-spongebob.gif" alt="Cute Pig">
+  </div>
+
+  <h1>🦛 WORKOUT 🦛</h1>
+
+  <h2>DAY 1 : Monday</h2>
+  <button class="toggle-btn" onclick="toggleTable('table1')">Show/Hide Table</button>
+  
+  <table id="table1" style="display:none">
+    <tr><th>Exercise</th><th>Sets</th><th>Reps</th></tr>
+    <tr><td><a  target="_blank"> บอร์ดวิดพื้น (สีเขียว มุมเฉียง  / \ )</a></td><td>2</td><td>8-10 ครั้ง</td></tr>
+    <tr><td><a  target="_blank"> บอร์ดวิดพื้น (สีเหลือง แนวนอน  -- -- )</a></td><td>2</td><td>10-12 ครั้ง</td></tr>
+    <tr><td><a  target="_blank">Dumbbell Lateral Raise (ถือดัมเบลกางแขน)</a></td><td>2</td><td>10-12 ครั้ง</td></tr>
+    <tr><td><a  target="_blank">Dumbbell Squat (สควอทถือดัมเบล)</a></td><td>2</td><td>15 ครั้ง</td></tr>
+    <tr><td><a  target="_blank">plank (แพงค์)</a></td><td>3</td><td>1 นาที</td></tr>
+  </table>
+
+  <h2>DAY 2 : Wednesday</h2>
+  <button class="toggle-btn" onclick="toggleTable('table2')">Show/Hide Table</button>
+  <table id="table2" style="display:none">
+    <tr><th>Exercise</th><th>Sets</th><th>Reps</th></tr>
+    <tr><td><a target="_blank">Pull-ups (ดึงข้อคว่ำมือ)</a></td><td>3</td><td>เท่าที่ไหว</td></tr>
+    <tr><td><a target="_blank">บอร์ดวิดพื้น (สีแดง มุมเฉียงข้างล่าง / \ )</a></td><td>2</td><td>12 ครั้ง</td></tr>
+    <tr><td><a target="_blank">บอร์ดวิดพื้น (สีน้ำเงิน มุมเฉียง  / \ )</a></td><td>2</td><td>12 ครั้ง</td></tr>
+    <tr><td><a target="_blank">Dumbbell Bicep Curl (ยกดัมเบลหน้าแขน)</a></td><td>2</td><td>12 ครั้ง</td></tr>
+    <tr><td><a target="_blank">Leg Raises(นอนยกขา)</a></td><td>2</td><td>10-12 ครั้ง</td></tr>
+  </table>
+
+  <h2>DAY 3 : Friday</h2>
+  <button class="toggle-btn" onclick="toggleTable('table3')">Show/Hide Table</button>
+  <table id="table3" style="display:none">
+    <tr><th>Exercise</th><th>Sets</th><th>Reps</th></tr>
+    <tr><td><a target="_blank">Chin-ups (ดึงข้อหงายมือ)</a></td><td>3</td><td>เท่าที่ไหว</td></tr>
+    <tr><td><a target="_blank">บอร์ดวิดพื้น (สีเขียว มุมเฉียง  / \ )</a></td><td>3</td><td>10-12 ครั้ง</td></tr>
+    <tr><td><a target="_blank">Dumbbell Overhead Press (ชูดัมเบลเหนือหัว)</a></td><td>2</td><td>10-12 ครั้ง</td></tr>
+    <tr><td><a target="_blank">Dumbbell Squat (สควอทถือดัมเบล)</a></td><td>3</td><td>15 ครั้ง</td></tr>
+  </table>
+
+  <script>
+    function toggleTable(tableId) {
+      var table = document.getElementById(tableId);
+      if (table.style.display === "none") {
+        table.style.display = "table";
+      } else {
+        table.style.display = "none";
+      }
+    }
+  </script>
+
+</body>
+</html>
